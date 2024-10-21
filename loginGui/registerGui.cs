@@ -11,11 +11,11 @@ using System.Windows.Forms;
 
 namespace loginGui
 {
-    public partial class registerGui : Form
+    public partial class registerScreen : Form
     {
         private bool isPlaceholderEmailTextBox, isPlaceholderPassTextBox, isPlaceholderRepPassTextBox = true;
 
-        public registerGui()
+        public registerScreen()
         {
             InitializeComponent();
 
@@ -53,8 +53,9 @@ namespace loginGui
 
         private void YesAccountLabel_Click(object sender, EventArgs e)
         {
-            StartScreen startscreen = (StartScreen)this.Owner;
-            startscreen.ShowLogin();
+            loginSreen loginForm = new loginSreen();         
+            loginForm.Show();
+            this.Hide();
         }
 
         private void HideInvalidEmailLabel(object? sender, EventArgs s)

@@ -6,10 +6,7 @@ namespace loginGui
         static void Main()
         {
             ApplicationConfiguration.Initialize();
-            Application.EnableVisualStyles();
-            Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new StartScreen());
-            //1328
+            Application.Run(new loginSreen());                   
         }
     }
 }

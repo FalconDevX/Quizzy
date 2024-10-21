@@ -57,12 +57,6 @@ namespace loginGui
         {
             InvalidEmailLabel.Visible = false;
         }
-
-
-
-
-
-
         private void RemovePlaceholderEmailTextBox(object? sender, EventArgs s)
         {
             if (isPlaceholderEmailTextBox)
@@ -126,16 +120,11 @@ namespace loginGui
 
         private void LackAccountLabel_Click(object sender, EventArgs e)
         {
-            StartScreen startscreen = (StartScreen)this.Owner;
-            startscreen.ShowRegister();
-        }
-
-        private void button1_Click(object sender, EventArgs e)
-        {
+            registerScreen registerForm = new registerScreen();
+            registerForm.Show();
             this.Hide();
-            StartScreen MainMenuForm = new StartScreen();
-            MainMenuForm.ShowDialog();
-            //this.Close();
+            
+              
         }
 
         private bool IsValidEmail(string email)

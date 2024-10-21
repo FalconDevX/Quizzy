@@ -4,9 +4,6 @@
     <Compile Update="loginGui.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="StartScreen.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Update="registerGui.cs">
       <SubType>Form</SubType>
     </Compile>

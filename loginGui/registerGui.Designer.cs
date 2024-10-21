@@ -1,6 +1,6 @@
 ﻿namespace loginGui
 {
-    partial class registerGui
+    partial class registerScreen
     {
         /// <summary>
         /// Required designer variable.
@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(registerGui));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(registerScreen));
             YesAccountLabel = new Label();
             ShowPassCheckBox = new CheckBox();
             RegisterButton = new Button();
@@ -177,7 +177,7 @@
             QuizzyLogo.TabIndex = 21;
             QuizzyLogo.TabStop = false;
             // 
-            // registerGui
+            // registerScreen
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -196,7 +196,7 @@
             Controls.Add(RegisterLabel);
             FormBorderStyle = FormBorderStyle.None;
             Icon = (Icon)resources.GetObject("$this.Icon");
-            Name = "registerGui";
+            Name = "registerScreen";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "registerGui";
             ((System.ComponentModel.ISupportInitialize)QuizzyLogo).EndInit();
