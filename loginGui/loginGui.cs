@@ -9,6 +9,8 @@ namespace loginGui
         public loginSreen()
         {
             InitializeComponent();
+            
+            this.Text = "Quizzy";
 
             //Ustawianie kursora/focusu na label
             LoginLabel.Select();

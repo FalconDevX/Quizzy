@@ -19,6 +19,8 @@ namespace loginGui
         {
             InitializeComponent();
 
+            this.Text = "Quizzy";
+
             RegisterLabel.Select();
 
             PassNotMatchLabel.Visible = false;
