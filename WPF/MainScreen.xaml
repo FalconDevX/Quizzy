@@ -7,7 +7,7 @@
         xmlns:local="clr-namespace:WPF"
         mc:Ignorable="d"
         Title="Quizzy" 
-        WindowState="Maximized"
+        WindowState="Normal"
         WindowStyle="None"
         Width="1700" Height="1080"
         Icon="Resources/StartScreen/Icon.ico">

@@ -6,6 +6,8 @@
             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
             xmlns:local="clr-namespace:WPF"
             mc:Ignorable="d"
+            Background="Transparent"
+            AllowsTransparency="True"
             WindowStyle="None"
             ResizeMode="CanResizeWithGrip"
             WindowStartupLocation="CenterScreen"
