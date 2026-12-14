@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NewLoginGui")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57376a8adf8dbfbd831fcee53e5103141d40f9c9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dcef73c5f552a3e239ac1d507484c8db516804dd")]
 [assembly: System.Reflection.AssemblyProductAttribute("NewLoginGui")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NewLoginGui")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

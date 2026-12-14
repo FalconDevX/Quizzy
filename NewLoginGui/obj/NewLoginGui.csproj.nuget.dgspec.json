@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Quizzy\\master\\Quizzy\\NewLoginGui\\NewLoginGui.csproj": {}
+    "D:\\Quizzy\\master\\Quizzy\\NewLoginGui\\NewLoginGui.csproj": {}
   },
   "projects": {
-    "C:\\Quizzy\\master\\Quizzy\\NewLoginGui\\NewLoginGui.csproj": {
+    "D:\\Quizzy\\master\\Quizzy\\NewLoginGui\\NewLoginGui.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Quizzy\\master\\Quizzy\\NewLoginGui\\NewLoginGui.csproj",
+        "projectUniqueName": "D:\\Quizzy\\master\\Quizzy\\NewLoginGui\\NewLoginGui.csproj",
         "projectName": "NewLoginGui",
-        "projectPath": "C:\\Quizzy\\master\\Quizzy\\NewLoginGui\\NewLoginGui.csproj",
+        "projectPath": "D:\\Quizzy\\master\\Quizzy\\NewLoginGui\\NewLoginGui.csproj",
         "packagesPath": "C:\\Users\\mateu\\.nuget\\packages\\",
-        "outputPath": "C:\\Quizzy\\master\\Quizzy\\NewLoginGui\\obj\\",
+        "outputPath": "D:\\Quizzy\\master\\Quizzy\\NewLoginGui\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mateu\\AppData\\Roaming\\NuGet\\NuGet.Config",
